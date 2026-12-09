@@ -1,0 +1,24 @@
+{
+  "reference_dt": 2.5e-06,
+  "checked_dt": 1.25e-06,
+  "reference_norm": 5.9806978660907815,
+  "reference_refinement_l2_difference": 1.1466475326638869e-12,
+  "residual_shell_k2_cutoff": 0,
+  "initial_unshifted_component_energies": [
+    10021.283767265026,
+    35.56001773695827
+  ],
+  "initial_energy_shares": [
+    0.996464097633694,
+    0.003535902366305997
+  ],
+  "shift_per_fine_component": 1e-12,
+  "total_shift": 2e-12,
+  "repeats": 11,
+  "timing": "single worker, warm-up then seeded shuffled whole integrations; wall and process CPU time; excludes reference, diagnostic norms, I/O, and common grid/band setup",
+  "python": "3.14.5",
+  "numpy": "2.5.1",
+  "scipy": "1.18.0",
+  "system": "Darwin",
+  "architecture": "arm64"
+}

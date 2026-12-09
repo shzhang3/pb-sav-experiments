@@ -1,0 +1,9 @@
+name: pb-sav-optimization
+channels:
+  - defaults
+dependencies:
+  - python=3.10.16
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - blas=1.0=openblas
+  - libopenblas=0.3.21

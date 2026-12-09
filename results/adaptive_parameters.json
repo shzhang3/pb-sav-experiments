@@ -1,0 +1,36 @@
+{
+  "grid": [
+    128,
+    128
+  ],
+  "T": 1,
+  "eps2": 0.0005,
+  "sigma": 20,
+  "length_scale": 0.2,
+  "fine_shift": 1e-12,
+  "total_shift": 8e-12,
+  "shell_upper_k2": [
+    1,
+    2,
+    4,
+    5,
+    8,
+    9,
+    25
+  ],
+  "taus": [
+    0.9,
+    0.95,
+    0.99
+  ],
+  "step_counts": [
+    200,
+    400,
+    800,
+    1600
+  ],
+  "timing_repeats": 5,
+  "solver": "Full real Fourier grid, Parseval products and diagonal reduced Woodbury matrix. Predictor shares base and per-band products. First previous-increment step uses SAV predictor.",
+  "condition": "Euclidean 2-norm condition of the reduced SMW matrix in normalized component coordinates; switching counts any change of partition.",
+  "adaptive_timing": "Integration, previous increment or fused predictor and greedy selection included. Offline diagnostics, I/O, mask construction, and exact reference excluded."
+}
